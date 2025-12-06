@@ -1,0 +1,52 @@
+# ===== Unity generated files =====
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# ===== Visual Studio / Rider =====
+.vs/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# ===== Unity Cache =====
+UserSettings/
+*.apk
+*.aab
+*.unitypackage
+
+# ===== OS files =====
+# Windows
+Thumbs.db
+[Dd]esktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ===== TextMesh Pro =====
+[Tt]extMesh Pro/
+
+# ===== Builds =====
+*.exe
+*.apk
+*.aab
+*.app
+*.xcodeproj/
+project.lock.json
+
+# ===== Crash Reports =====
+sysinfo.txt
+
+# ===== Collaboration =====
+.collab/
